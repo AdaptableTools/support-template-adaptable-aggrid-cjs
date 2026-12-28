@@ -8,8 +8,8 @@
     "format": "prettier --write \"src/**/*.{js,jsx,ts,tsx,css,scss,md,json,html}\""
   },
   "dependencies": {
-    "@adaptabletools/adaptable-cjs": "24.0.0",
-    "ag-grid-enterprise": "36.2.0"
+    "@adaptabletools/adaptable-cjs": "~24.1.0",
+    "ag-grid-enterprise": "~36.3.0"
   },
   "keywords": [],
   "author": "JonnyAdaptableTools",
@@ -23,5 +23,12 @@
     "prettier": "^2.8.8",
     "process": "^0.11.10",
     "typescript": "4.9.5"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  },
+  "alias": {
+    "ag-grid-enterprise": "./node_modules/ag-grid-enterprise/dist/package/main.cjs.js",
+    "ag-grid-community": "./node_modules/ag-grid-community/dist/package/main.cjs.js"
   }
 }
